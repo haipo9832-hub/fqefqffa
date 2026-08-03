@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TIPA — VIP FEATURE CENTER</title>
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Background Animated Glows (Particle Effects) -->
+    <div class="bg-particles" id="particles"></div>
+    <div class="bg-glow top-left"></div>
+    <div class="bg-glow bottom-right"></div>
+    <div class="scan-line"></div>
+
+    <!-- VIP Key Login Screen -->
+    <div id="login-screen" class="login-container active">
+        <div class="login-card glass-panel">
+            <div class="login-icon">
+                <i class="ph-fill ph-shield-check"></i>
+            </div>
+            <h1 class="login-title">TIPA Hacking Pro</h1>
+            <p class="login-subtitle">BY Pô Mod</p>
+            
+            <div class="input-group">
+                <input type="password" id="vip-key-input" placeholder="Enter Key..." autocomplete="off" autocorrect="off" autocapitalize="characters">
+                <div class="input-glow"></div>
+            </div>
+            
+            <button id="login-btn" class="btn-primary login-btn">
+                VERIFY KEY <i class="ph ph-arrow-right"></i>
+            </button>
+            <p class="login-hint" style="font-size: 0.95rem;">Mua reg ib zalo: <b style="color: var(--accent);">0909159755</b></p>
+        </div>
+    </div>
+
+    <!-- Main Dashboard -->
+    <div id="main-dashboard" class="dashboard-container hidden">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <span class="section-label">TIPA Hacking Pro</span>
+                <h1 class="main-heading">BY Pô Mod</h1>
+                <p class="subtitle" style="color: var(--accent); font-weight: 600;">Mua reg ib zalo : 0909159755</p>
+            </div>
+            <div class="header-right">
+                <div class="status-badge">
+                    <span class="status-dot online"></span>
+                    <span class="status-text">10 FEATURES • ONLINE</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Feature Grid -->
+        <main class="feature-grid" id="feature-grid">
+            <!-- Cards will be injected here by JS -->
+        </main>
+    </div>
+
+    <!-- Premium Modal -->
+    <div class="modal-overlay" id="feature-modal">
+        <div class="modal-content glass-panel">
+            <button class="modal-close" id="modal-close"><i class="ph ph-x"></i></button>
+            <div class="modal-header">
+                <div class="modal-icon-container" id="modal-icon"></div>
+                <div class="modal-title-wrap">
+                    <h2 id="modal-title">Feature Name</h2>
+                    <span class="modal-status" id="modal-status">STATUS</span>
+                </div>
+            </div>
+            <p class="modal-description" id="modal-desc">Description goes here.</p>
+            
+            <div class="modal-visualization" id="modal-visual">
+                <!-- Dynamic visual content injected here -->
+            </div>
+            
+            <div class="modal-actions" id="modal-actions">
+                <!-- Action buttons/toggles injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
